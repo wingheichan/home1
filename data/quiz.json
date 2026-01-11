@@ -1,0 +1,94 @@
+{
+  "Math": {
+    "Arithmetic": [
+      {
+        "q": "What is 7×8?",
+        "choices": [
+          "54",
+          "56",
+          "58",
+          "64"
+        ],
+        "a": 1
+      }
+    ],
+    "Algebra": [
+      {
+        "q": "Solve for x: 2x + 3 = 11",
+        "choices": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  "Language": {
+    "Spanish Basics": [
+      {
+        "q": "What is 'cat' in Spanish?",
+        "choices": [
+          "perro",
+          "gato",
+          "casa",
+          "leche"
+        ],
+        "a": 1
+      }
+    ]
+  },
+  "French": {
+    "Food": [
+      {
+        "q": "What is 'bread' in French?",
+        "choices": [
+          "pain",
+          "fromage",
+          "beurre",
+          "lait"
+        ],
+        "a": 0
+      }
+    ],
+    "Body": [
+      {
+        "q": "What is 'hand' in French?",
+        "choices": [
+          "pied",
+          "bras",
+          "main",
+          "tête"
+        ],
+        "a": 2
+      }
+    ]
+  },
+  "Spanish": {
+    "Greetings": [
+      {
+        "q": "Translate 'Good morning'",
+        "choices": [
+          "Buenas noches",
+          "Buenos días",
+          "Buenas tardes",
+          "Hola"
+        ],
+        "a": 1
+      }
+    ],
+    "Expressions": [
+      {
+        "q": "Translate 'Thank you'",
+        "choices": [
+          "Lo siento",
+          "De nada",
+          "Gracias",
+          "Por favor"
+        ],
+        "a": 2
+      }
+    ]
+  }
+}

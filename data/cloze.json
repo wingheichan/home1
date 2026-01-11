@@ -1,0 +1,46 @@
+{
+  "Proverbs": {
+    "English": [
+      {
+        "s": "A _____ in time saves nine.",
+        "a": "stitch"
+      }
+    ]
+  },
+  "Language": {
+    "Spanish Articles": [
+      {
+        "s": "______ casa es grande.",
+        "a": "La"
+      }
+    ]
+  },
+  "French": {
+    "Food": [
+      {
+        "s": "Le _____ est au four.",
+        "a": "pain"
+      }
+    ],
+    "Body": [
+      {
+        "s": "Elle a mal à la _____.",
+        "a": "tête"
+      }
+    ]
+  },
+  "Spanish": {
+    "Greetings": [
+      {
+        "s": "Di _____ cuando entras.",
+        "a": "hola"
+      }
+    ],
+    "Expressions": [
+      {
+        "s": "Gracias significa _____.",
+        "a": "gracias"
+      }
+    ]
+  }
+}

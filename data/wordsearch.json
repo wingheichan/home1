@@ -1,0 +1,16 @@
+{
+  "Animals": [
+    "CAT",
+    "DOG",
+    "COW",
+    "HORSE",
+    "BIRD"
+  ],
+  "Countries": [
+    "SPAIN",
+    "FRANCE",
+    "CHINA",
+    "JAPAN",
+    "INDIA"
+  ]
+}

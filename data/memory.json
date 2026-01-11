@@ -1,0 +1,42 @@
+{
+  "Vocabulary": {
+    "Animals": [
+      {
+        "a": "cat",
+        "b": "gato"
+      },
+      {
+        "a": "dog",
+        "b": "perro"
+      }
+    ]
+  },
+  "French": {
+    "Food": [
+      {
+        "a": "bread",
+        "b": "pain"
+      }
+    ],
+    "Body": [
+      {
+        "a": "hand",
+        "b": "main"
+      }
+    ]
+  },
+  "Spanish": {
+    "Greetings": [
+      {
+        "a": "hello",
+        "b": "hola"
+      }
+    ],
+    "Expressions": [
+      {
+        "a": "thank you",
+        "b": "gracias"
+      }
+    ]
+  }
+}
